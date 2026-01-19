@@ -14,4 +14,10 @@ build/
 .DS_Store
 Thumbs.db
 .si.json
+# Smart IDE / local config
+.si.json
+
+# build output / local binaries
+
+main.exe
 main
