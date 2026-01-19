@@ -1,0 +1,19 @@
+{
+  "plugin": "org.smartide.plugin.cpp",
+  "run": "clang++ -w -std=c++2c main.cpp -o main && ./main ",
+  "gui": false,
+  "intelligence": {
+    ".json": {
+      "enabled": true,
+      "run": "vscode-json-language-server --stdio"
+    },
+    ".cpp": {
+      "enabled": true,
+      "run": "clangd"
+    },
+    ".md": {
+      "enabled": true,
+      "run": "marksman server"
+    }
+  }
+}
