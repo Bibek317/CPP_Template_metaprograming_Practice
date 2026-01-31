@@ -33,5 +33,6 @@ int main() {
     
     Vec2 v{1,2};
     std::println("{}", v);
+    
     return 0;
 }

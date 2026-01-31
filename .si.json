@@ -1,6 +1,6 @@
 {
   "plugin": "org.smartide.plugin.cpp",
-  "run": "clang++ -w -std=c++23 main.cpp -o main && ./main ",
+  "run": "clang++ -w -std=c++23 practice.cpp -o main && ./main ",
   "gui": false,
   "intelligence": {
     ".json": {
