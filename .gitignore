@@ -12,4 +12,24 @@ build/
 
 # OS files
 .DS_Store
+<<<<<<< Updated upstream
+<<<<<<< HEAD
 Thumbs.db
+=======
+Thumbs.db
+.si.json
+# Smart IDE / local config
+.si.json
+
+# build output / local binaries
+
+main.exe
+main
+>>>>>>> 2b456ff0483ac608fef70515ec8ea16f0f3c3051
+=======
+Thumbs.db
+.vscode/
+
+main
+.si.json
+>>>>>>> Stashed changes
